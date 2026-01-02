@@ -54,7 +54,7 @@ I combine **data science**, **Power BI development**, and **educational research
 
 ### **📘 Future Skills Dashboards**
 
-A set of 4 analytical dashboards developed for Future Skills Research at Kingston University:
+A set of 4 analytical dashboards 
 
 * Engagement Overview
 * Skills Scores Benchmarking
