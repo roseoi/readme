@@ -1,101 +1,70 @@
-# roseoi
-Bello mọi người,
 # 👋 Hi, I'm Hà Rose Bùi
 
-🎓 **Future Skills Research Fellow | Data Analyst | Educational Researcher**
-📍 Based in London, UK
-💡 Passionate about *data-driven insights*, *learning analytics*, and building *equitable educational systems* through evidence-based solutions.
+I work at the intersection of **higher education, data, and research** — turning messy datasets into useful insights, dashboards, and evidence for better decision-making.
 
-I combine **data science**, **Power BI development**, and **educational research** to design dashboards, analyse large-scale datasets, and produce insights that influence policy, student support, and curriculum innovation.
-
----
+My work spans **student outcomes, institutional performance, benchmarking, widening participation, graduate outcomes, and educational research**.
 
 ## 🔍 What I Do
 
-### **📊 Data Analysis & Visualisation**
+### 📊 Data & Analytics
 
-* Power BI dashboards (engagement, outcomes, future skills, benchmarking)
-* Python (Pandas, NumPy, Scikit-learn, StatsModels)
-* R for statistical modelling (EFA, CFA, SEM)
-* Interactive visual reporting (Tableau, Power BI, Python)
+* Python for data cleaning, analysis, modelling, and automation
+* SQL for querying and transforming large datasets
+* Power BI and Tableau for dashboard development and visual storytelling
+* Statistical analysis including regression, logistic regression, EFA, and CFA
 
-### **🔬 Research & Analytics**
+### 🎓 Higher Education Analytics
 
-* Large-scale survey design and analysis
-* Factor analysis, regression modelling, reliability testing
-* Mixed-methods research (quant + qual)
-* Learning analytics for widening participation and student success
+* Student outcomes and attainment
+* Graduate outcomes
+* Institutional performance
+* League tables and benchmarking
+* Widening participation and social mobility
+* Value-added and expected-outcome modelling
+* Student experience and engagement
 
-### **💻 Tech & Development**
+### 🛠️ Tools
 
-* Python • R • SQL
-* Power BI • DAX • Power Query
-* GitHub • Markdown • Jupyter
-* Website editing (HTML, no-code platforms)
+**Python • SQL • R • Power BI • Tableau • Excel • DAX • Power Query • Git • GitHub • Jupyter**
 
 ---
 
 ## 📂 Featured Projects
 
-### **📌 Power BI Projects**
+### 📈 Higher Education League Table Analysis
 
-* **📈 Project 1: Student Skills Development Dashboard**
-  Insights on skills growth across interventions using slicers, KPIs, and DAX.
+Comparing institutional and subject-level performance across years, including ranking movements, benchmarking, and competitor analysis.
 
-* **🎯 Project 2: Engagement & Performance Dashboard**
-  Data modelling + automated refresh with Power Query.
+### 🧠 Student Mental Health Analysis
 
-* **📚 Project 3: Multi-layered Insight Dashboard**
-  Drillthrough pages, tooltip visuals, and dynamic story paths.
+Exploratory analysis and predictive modelling using logistic regression and classification techniques.
 
-👉 Each project includes PBIX files, visuals, and Canva summaries.
+### 🎓 Student Outcomes & Attainment
 
----
+Exploring relationships between entry qualifications, demographic characteristics, attainment, and degree outcomes.
 
-### **📘 Future Skills Dashboards**
+### 📊 Dashboard Projects
 
-A set of 4 analytical dashboards 
+Interactive Power BI and Tableau dashboards covering performance, segmentation, outcomes, and institutional insight.
 
-* Engagement Overview
-* Skills Scores Benchmarking
-* Outcome Patterns
-* WP vs Non-WP Comparative Dashboard
+### 🔬 Educational Research
+
+Quantitative and mixed-methods projects exploring student learning, skills development, social mobility, and educational outcomes.
 
 ---
 
-### **🧠 EFA & CFA Statistical Modelling (R/lavaan)**
+## 🌱 Currently Exploring
 
-* Tested two-factor and multi-factor constructs of graduate attributes
-* Includes fit indices, factor loadings, visual diagrams, and interpretations
-* Demonstrates advanced statistical modelling for educational datasets
-
----
-
-## 🧰 Tools & Technologies
-
-| Category          | Tools                      |
-| ----------------- | -------------------------- |
-| **Data Analysis** | Python, R, SQL             |
-| **Visualisation** | Power BI, Tableau          |
-| **Statistics**    | lavaan, psych, statsmodels |
-| **Development**   | Git, GitHub, Jupyter       |
-| **Design**        | Canva, Figma               |
-| **Other**         | Power Query, DAX           |
+* Better ways to measure **value added** in higher education
+* Social mobility and the civic role of universities
+* Learning, competence, and productivity in the AI era
+* Predictive and explanatory modelling for student outcomes
+* Better data storytelling for institutional decision-making
 
 ---
 
-## 🌱 Currently Working On
+## 📫 Connect
 
-* Building a comprehensive portfolio of data analytics projects
-* Conducting CFA/EFA for graduate attribute models
-* Creating a data literacy framework for widening participation
-* Enhancing my GitHub with end-to-end workflow documentation
+Always happy to connect with people interested in **higher education, analytics, data visualisation, and educational research**.
 
----
-
-## 📫 Connect With Me
-
-
----
-
-⭐️ *If you find my work helpful, feel free to star some repositories or connect with me!*
+⭐️ Feel free to explore the repositories — this is where I document projects, experiments, and things I learn along the way.
